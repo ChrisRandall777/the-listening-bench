@@ -24,11 +24,11 @@ function BenchPlaceholder() {
 export default function Hero() {
   return (
     <section id="top" className={styles.hero} aria-labelledby="hero-title">
-      <img src="/images/flower_border.png" alt="" className={styles.background} aria-hidden="true" />
+      <img src="/images/flower_border.png" type="image/png" alt="" className={styles.background} aria-hidden="true" />
       <div className={styles.content}>
         <h1 id="hero-title" className={styles.title}>{site.title}</h1>
 
-        <img src="/images/bench.png" alt="Watercolor of a wooden garden bench among pink flowers" className={styles.bench} />
+        <img src="/images/bench.png" type="image/png" alt="Watercolor of a wooden garden bench among pink flowers" className={styles.bench} />
 
         <p className={styles.role}>{site.role}</p>
         <p className={styles.name}>{site.name}</p>
