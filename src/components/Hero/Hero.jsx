@@ -1,5 +1,4 @@
 import { site } from '../../data/content.js';
-import ImageSlot from '../ImageSlot/ImageSlot.jsx';
 import styles from './Hero.module.css';
 
 function BenchPlaceholder() {
@@ -29,9 +28,7 @@ export default function Hero() {
       <div className={styles.content}>
         <h1 id="hero-title" className={styles.title}>{site.title}</h1>
 
-        <ImageSlot src="/images/bench.png" alt="Watercolor of a wooden garden bench among pink flowers" className={styles.bench}>
-          <BenchPlaceholder />
-        </ImageSlot>
+        <img src="/images/bench.png" alt="Watercolor of a wooden garden bench among pink flowers" className={styles.bench} />
 
         <p className={styles.role}>{site.role}</p>
         <p className={styles.name}>{site.name}</p>
