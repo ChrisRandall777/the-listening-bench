@@ -1,0 +1,14 @@
+.profile { padding: var(--space-section) 1.25rem; }
+.card {
+  max-width: 28rem; margin: 0 auto; text-align: center;
+  padding: clamp(1.5rem, 4vw, 2.25rem);
+  background: linear-gradient(180deg, var(--sage-light), var(--sage));
+  border-radius: var(--radius);
+}
+.photo { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 2px; margin-bottom: 1.75rem; background: var(--sage-light); }
+div.photo { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.5rem; }
+.silhouette { width: 40%; height: auto; }
+.hint { font-size: 0.9rem; font-style: italic; color: var(--ink-soft); }
+.name { font-size: clamp(2rem, 5vw, 2.5rem); margin-bottom: 1rem; }
+.facts { font-size: 1.25rem; line-height: 1.7; }
+.careersHeading { font-family: var(--font-script); font-size: 2rem; font-weight: 600; margin: 1.75rem 0 0.75rem; }

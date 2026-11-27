@@ -1,0 +1,9 @@
+.experience { padding: var(--space-section) 1.25rem; background: #f8f7f3; }
+.inner { max-width: var(--width); margin: 0 auto; }
+.heading { font-size: clamp(2.2rem, 5vw, 3.2rem); text-align: center; margin-bottom: 2.5rem; }
+.grid { display: grid; gap: 2.5rem 3rem; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); }
+.title { font-size: 1.15rem; font-weight: 500; font-variant: small-caps; letter-spacing: 0.06em; text-transform: lowercase; margin-bottom: 0.9rem; padding-bottom: 0.5rem; border-bottom: 2px solid var(--sage); }
+.place { font-size: 0.95em; text-transform: none; letter-spacing: 0; font-variant: normal; color: var(--ink-soft); }
+.list li { position: relative; padding-left: 1.3rem; margin-bottom: 0.55rem; }
+.list li::before { content: ''; position: absolute; left: 0.1rem; top: 0.7em; width: 0.4rem; height: 0.4rem; border-radius: 50%; background: var(--leaf); }
+@media (min-width: 1000px) { .experience { padding: var(--space-section) 120px; } }
