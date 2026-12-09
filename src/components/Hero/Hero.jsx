@@ -1,4 +1,4 @@
-import { site } from '../../data/content.js';
+import { site, hero } from '../../data/content.js';
 import styles from './Hero.module.css';
 import flowerBorder from '/images/flower_border.png';
 import bench from '/images/bench.png';
@@ -14,6 +14,7 @@ export default function Hero() {
 
         <p className={styles.role}>{site.role}</p>
         <p className={styles.name}>{site.name}</p>
+        <p>{hero.heroText}</p>
 
         <div className={styles.actions}>
           <a className={styles.primary} href="#contact">Get in touch</a>

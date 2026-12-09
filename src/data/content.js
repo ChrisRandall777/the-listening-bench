@@ -17,6 +17,10 @@ export const nav = [
   { label: 'Contact', href: '#contact' },
 ];
 
+export const hero = {
+  heroText: 'Serving Chicago\'s western suburbs'
+}
+
 export const about = {
   heading: 'The Listening Bench',
   paragraphs: [
@@ -55,7 +59,6 @@ export const experience = [
     items: [
       'Led Bible studies at DuPage County Jail, Wheaton, IL',
       'Served meals to the Tivoli Hotel residents',
-      'Served water, popcorn at 4th of July Parade',
       'Dispensed ashes on Ash Wednesday at train station',
       'Performed funerals, interments and weddings',
     ],

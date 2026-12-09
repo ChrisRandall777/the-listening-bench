@@ -12,10 +12,10 @@
 }
 .content { position: relative; z-index: 1; max-width: 42rem; margin: 0 auto; text-align: center; }
 .title { font-size: clamp(3rem, 9vw, 5.5rem); margin-bottom: clamp(1rem, 3vw, 2rem); }
-.bench { width: min(100%, 26rem); margin: 0 auto clamp(1rem, 3vw, 2rem); }
+.bench { width: 300px; margin: 0 auto clamp(1rem, 3vw, 2rem); }
 .placeholder { width: 100%; height: auto; }
 .role { font-style: italic; font-size: 1.5rem; margin-bottom: 0.2rem; }
-.name { font-size: 1.6rem; margin-bottom: 2rem; }
+.name { font-size: 1.6rem; margin-bottom: 2rem; margin-bottom: 0.2rem; }
 
 .actions { display: flex; flex-wrap: wrap; gap: 0.9rem; justify-content: center; }
 .primary, .secondary {
@@ -26,3 +26,11 @@
 .primary { background: var(--ink); color: var(--paper); }
 .primary:hover { background: var(--rose); border-color: var(--rose); }
 .secondary:hover { background: var(--blush); }
+
+@media (max-height: 800px) {
+  .bench { width: 200px; }
+}
+
+@media (max-height: 700px) {
+  .bench { display: none; }
+}
