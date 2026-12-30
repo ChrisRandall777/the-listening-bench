@@ -1,7 +1,6 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
-export default defineConfig({ 
-    base: '/the-listening-bench/',
+export default defineConfig({
     plugins: [react()]
 });
